@@ -13,7 +13,7 @@ jobs:
       - name: Code auschecken
         uses: actions/checkout@v4
 
-      - name: Python einrichten
+      - name: Python enrichten
         uses: actions/setup-python@v5
         with:
           python-version: '3.10'
